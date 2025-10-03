@@ -1,0 +1,14 @@
+Para compilar os arquivos:
+
+gcc Auxiliar.c -o Auxiliar
+gcc Mult_Matrix_Seq.c -o Sequencial
+gcc Mult_Matrix_Process.c -o Processos -lm
+gcc Mult_Matrix_Threads.c -o Threads -lm -pthread
+
+Para executá-los:
+
+./Auxiliar [dimensao1] [dimensao2] [dimensao3] [dimensao4]
+./Sequencial MatrizA.txt MatrizB.txt ResultSeq.txt
+./Processos MatrizA.txt MatrizB.txt [P]
+./Threads MatrizA.txt MatrizB.txt [P]
+
